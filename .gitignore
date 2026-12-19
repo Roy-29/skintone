@@ -5,7 +5,20 @@ __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
 *.egg-info/
+
+# Local environment & secret files
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+secrets.*
+*.log
 
 # Datasets
 data_external/

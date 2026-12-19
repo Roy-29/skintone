@@ -1,0 +1,24 @@
+{
+  "title": "Code and Evaluation Pipeline for Cross-Dataset Skin Lesion Classification, Robustness, and Explainability",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Roy, Swapnil",
+      "affiliation": "Department of Computer Science and Engineering, Khulna, Bangladesh",
+      "orcid": "0009-0002-3411-1406"
+    },
+    {
+      "name": "Jhumur, Sadia Islam",
+      "affiliation": "Department of Computer Science and Engineering, Khulna, Bangladesh"
+    },
+    {
+      "name": "Rahman, Kanchi",
+      "affiliation": "Department of Computer Science and Engineering, Khulna, Bangladesh"
+    },
+    {
+      "name": "Moin, Sk",
+      "affiliation": "Department of Computer Science and Engineering, Khulna, Bangladesh"
+    }
+  ]
+}
