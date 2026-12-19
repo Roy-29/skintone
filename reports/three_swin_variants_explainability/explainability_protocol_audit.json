@@ -1,0 +1,68 @@
+{
+  "experiment": "Three Swin variants explainability analysis",
+  "dataset": "Labeled BCN external evaluation subset",
+  "metadata_path": "D:\\SkinLesionResearch\\splits\\bcn_external_eval_7class.csv",
+  "image_root": "D:\\SkinLesionResearch\\data_external\\BCN20000\\bcn_20k_train",
+  "number_of_dataset_images": 11933,
+  "number_of_unique_dataset_lesions": 3451,
+  "number_of_selected_images": 42,
+  "number_of_unique_selected_lesions": 42,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "models": {
+    "Baseline_Swin": "D:\\SkinLesionResearch\\models\\swin_t_baseline_best.pth",
+    "ClassBalanced_Swin": "D:\\SkinLesionResearch\\models\\swin_t_classbalanced_best.pth",
+    "CorrectedCE_Recovery": "D:\\SkinLesionResearch\\models\\swin_t_ce_corrected_resume_best.pth"
+  },
+  "target_layer": "model.layers[-1].blocks[-1].norm2",
+  "methods": [
+    "Grad-CAM",
+    "LayerCAM"
+  ],
+  "target_types": [
+    "predicted_class",
+    "true_class"
+  ],
+  "selection_groups": [
+    "all_correct",
+    "all_incorrect",
+    "mixed_outcome"
+  ],
+  "selection_strategy": "Deterministic SHA-256 ordering; up to two images per class and outcome group; maximum one image per lesion.",
+  "preprocessing": {
+    "resize": [
+      256,
+      256
+    ],
+    "center_crop": [
+      224,
+      224
+    ],
+    "normalization": "ImageNet mean and standard deviation"
+  },
+  "map_similarity": {
+    "method": "Spearman correlation",
+    "target": "True-class Grad-CAM maps",
+    "interpretation": "Descriptive spatial similarity only; not localization accuracy."
+  },
+  "segmentation_masks_used": false,
+  "model_training_performed": false,
+  "fine_tuning_performed": false,
+  "external_label_based_model_selection": false,
+  "limitations": [
+    "CAM maps are qualitative feature attribution outputs.",
+    "No lesion segmentation masks were used.",
+    "No localization accuracy, Dice, or IoU claim is supported.",
+    "Map similarity does not establish explanation faithfulness.",
+    "Selected images are illustrative, not a prevalence sample.",
+    "Patient-level clustering was unavailable.",
+    "The labeled BCN subset is not the official BCN20000 test set."
+  ]
+}

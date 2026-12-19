@@ -1,0 +1,28 @@
+{
+  "analysis": "raw_probability_calibration",
+  "images": 11933,
+  "unique_lesions": 3451,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "ece_bins": 15,
+  "bootstrap_replicates": 5000,
+  "random_seed": 20261106,
+  "bootstrap_unit": "class-stratified lesion_id clusters",
+  "probability_aggregation": "Mean class probabilities per lesion for lesion-level analysis",
+  "calibration_fitting": false,
+  "bcn_label_based_model_selection": false,
+  "metrics": [
+    "top_label_ece_15",
+    "classwise_ece_15",
+    "brier_score",
+    "nll"
+  ],
+  "note": "No temperature scaling or other calibrator was fitted on BCN labels. Lesion-level results represent mean-probability aggregation, not a separately trained lesion classifier."
+}

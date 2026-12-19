@@ -1,0 +1,20 @@
+{
+    "experiment": "Corrected Standard CE Recovery Continuation",
+    "architecture": "swin_tiny_patch4_window7_224",
+    "source_checkpoint": "D:\\SkinLesionResearch\\models\\swin_t_ce_corrected_best.pth",
+    "source_checkpoint_epoch": 16,
+    "start_epoch": 17,
+    "max_epochs": 100,
+    "batch_size": 4,
+    "gradient_accumulation": 8,
+    "effective_batch_size_nominal": 32,
+    "loss": "Unweighted CrossEntropyLoss",
+    "accumulation": "Sum reduction; accumulated gradients divided by actual number of samples in each accumulation group.",
+    "backbone_lr_loaded": 9.672822322997307e-06,
+    "head_lr_loaded": 9.672822322997305e-05,
+    "weight_decay": 0.0001,
+    "amp": true,
+    "seed": 43,
+    "scheduler_note": "Original scheduler state unavailable. Cosine annealing restarted from saved optimizer learning rates.",
+    "external_data_used_for_selection": false
+}

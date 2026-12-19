@@ -1,0 +1,31 @@
+{
+  "experiment": "Baseline Swin-Tiny versus Class-Balanced Swin-Tiny",
+  "dataset": "BCN20000 mapped seven-class external evaluation subset",
+  "source_partition": "bcn_20k_train; not the official BCN20000 test partition",
+  "images": 11933,
+  "unique_lesions": 3451,
+  "models": [
+    "Baseline Swin-Tiny",
+    "Class-Balanced Swin-Tiny"
+  ],
+  "bootstrap_replicates": 5000,
+  "seed": 20261107,
+  "method": "Paired class-stratified lesion-cluster bootstrap",
+  "sampling": "Sample the same number of lesion IDs per observed class with replacement. All images of a selected lesion are retained. Identical sampled lesion IDs are used for both models within every bootstrap replicate.",
+  "difference_direction": "Class-Balanced minus Baseline",
+  "target_metrics": [
+    "macro_f1",
+    "balanced_accuracy",
+    "mel_recall"
+  ],
+  "multiple_comparison_correction": "Bonferroni correction for three target metrics, separately within image-level and lesion-level analyses. Adjusted two-sided percentile CI is 98.3333%.",
+  "other_metrics": "Accuracy is exploratory with pointwise 95% CI.",
+  "external_labels_used_for_training_or_tuning": false,
+  "limitations": [
+    "Class-stratified bootstrap conditions on observed lesion counts per class.",
+    "Patient-level clustering was not performed.",
+    "This is a labeled subset derived from bcn_20k_train, not the official BCN20000 test partition.",
+    "Image and lesion-level estimates represent different evaluation units.",
+    "The analysis compares the two evaluated checkpoints; it does not isolate class weighting from every other training implementation detail."
+  ]
+}

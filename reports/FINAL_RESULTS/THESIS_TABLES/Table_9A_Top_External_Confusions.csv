@@ -1,0 +1,16 @@
+True Class,Predicted Class,Errors,% of Errors,Model,dataset
+mel,nv,1884,29.5483,ResNet-50,BCN20000 External
+bcc,nv,1419,22.2553,ResNet-50,BCN20000 External
+bkl,nv,707,11.0885,ResNet-50,BCN20000 External
+akiec,nv,434,6.8068,ResNet-50,BCN20000 External
+bcc,akiec,252,3.9523,ResNet-50,BCN20000 External
+mel,nv,1408,21.5554,EfficientNet-B0,BCN20000 External
+bcc,nv,1070,16.3809,EfficientNet-B0,BCN20000 External
+mel,bkl,786,12.0331,EfficientNet-B0,BCN20000 External
+bcc,bkl,467,7.1494,EfficientNet-B0,BCN20000 External
+bkl,nv,457,6.9963,EfficientNet-B0,BCN20000 External
+mel,nv,1007,20.8058,Swin-Tiny,BCN20000 External
+bcc,nv,440,9.0909,Swin-Tiny,BCN20000 External
+mel,bkl,359,7.4174,Swin-Tiny,BCN20000 External
+bkl,nv,358,7.3967,Swin-Tiny,BCN20000 External
+bcc,akiec,308,6.3636,Swin-Tiny,BCN20000 External

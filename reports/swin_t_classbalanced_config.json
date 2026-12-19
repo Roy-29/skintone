@@ -1,0 +1,42 @@
+{
+  "experiment": "Swin-Tiny class-balanced loss",
+  "architecture": "swin_tiny_patch4_window7_224",
+  "training_csv": "D:\\SkinLesionResearch\\splits\\train.csv",
+  "validation_csv": "D:\\SkinLesionResearch\\splits\\validation.csv",
+  "image_size": 224,
+  "batch_size": 4,
+  "gradient_accumulation": 8,
+  "nominal_effective_batch_size": 32,
+  "class_weight_method": "Normalized inverse square root of HAM training image counts",
+  "class_weight_power": 0.5,
+  "class_counts_train_only": {
+    "akiec": 261,
+    "bcc": 410,
+    "bkl": 879,
+    "df": 92,
+    "mel": 891,
+    "nv": 5363,
+    "vasc": 113
+  },
+  "class_weights": {
+    "akiec": 2.618058661848909,
+    "bcc": 2.0888521366169837,
+    "bkl": 1.4266097555763477,
+    "df": 4.409666175803359,
+    "mel": 1.4169703900785662,
+    "nv": 0.5775581659085841,
+    "vasc": 3.978876005231989
+  },
+  "backbone_lr": 1e-05,
+  "head_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "warmup_epochs": 5,
+  "max_epochs": 100,
+  "early_stopping_patience": 10,
+  "random_seed": 42,
+  "amp": true,
+  "device": "cuda",
+  "checkpoint": "D:\\SkinLesionResearch\\models\\swin_t_classbalanced_best.pth",
+  "external_bcn_used_for_training_or_selection": false,
+  "gradient_accumulation_fix": "Divide accumulated gradients by the exact sum of target-class weights in the current accumulation group."
+}

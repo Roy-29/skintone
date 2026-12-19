@@ -1,0 +1,119 @@
+DDI SKIN-TONE ANALYSIS — THESIS SUMMARY
+========================================
+
+Dataset and scope
+-----------------
+The Dermatology Diagnostics Initiative (DDI) dataset was used as a
+secondary clinical-image dataset for skin-tone sensitivity analysis.
+The analysis was not treated as a direct replacement for the primary
+dermoscopic HAM10000/ISIC and BCN20000 evaluation.
+
+The DDI audit contained 656 images and 656 metadata records, with no
+missing image matches and no duplicate DDI filenames or DDI IDs.
+
+Skin-tone groups
+----------------
+The DDI metadata provided three Fitzpatrick skin-tone groups:
+
+- Fitzpatrick I-II
+- Fitzpatrick III-IV
+- Fitzpatrick V-VI
+
+Strict seven-class mapping
+--------------------------
+Disease labels were mapped only where a reasonably direct correspondence
+with the seven HAM10000 classes could be established.
+
+The resulting mapped subset contained 328 images.
+
+Mapped class distribution:
+
+akiec = 4
+bcc   = 49
+bkl   = 75
+df    = 22
+mel   = 21
+nv    = 143
+vasc  = 14
+
+Because of the sparse support of akiec and vasc, the main skin-tone
+subgroup comparison was additionally conducted using five more usable
+classes:
+
+bkl, df, mel, nv, vasc
+
+Common-five analysis
+--------------------
+The common-five subset contained 825 prediction rows, corresponding to
+275 images per model.
+
+Per-model skin-tone sample sizes:
+
+Fitzpatrick I-II   = 95
+Fitzpatrick III-IV = 112
+Fitzpatrick V-VI   = 68
+
+Macro-F1 by skin tone:
+
+ResNet-50
+I-II   = 0.1353
+III-IV = 0.1506
+V-VI   = 0.1106
+
+EfficientNet-B0
+I-II   = 0.1537
+III-IV = 0.1486
+V-VI   = 0.1387
+
+Swin-Tiny
+I-II   = 0.1638
+III-IV = 0.1863
+V-VI   = 0.1387
+
+Macro-F1 max-min gaps:
+
+ResNet-50       = 0.0399
+EfficientNet-B0 = 0.0151
+Swin-Tiny       = 0.0476
+
+Class-composition-standardized recall gaps:
+
+ResNet-50       = 0.0520
+EfficientNet-B0 = 0.0246
+Swin-Tiny       = 0.0186
+
+Interpretation
+--------------
+Performance differed across Fitzpatrick skin-tone groups, but the
+differences were not consistent across models.
+
+The skin-tone groups also differed in disease-class composition and
+sample size. Therefore, subgroup performance differences should not be
+interpreted as direct causal evidence of skin-tone bias.
+
+The DDI experiment is best described as a secondary skin-tone sensitivity
+or subgroup performance analysis under clinical-image domain shift.
+
+Recommended thesis language
+---------------------------
+"Performance varied across Fitzpatrick skin-tone groups on the DDI
+clinical-image subset. However, subgroup differences were not consistent
+across models and should be interpreted cautiously because disease-class
+composition and sample sizes differed across skin-tone groups.
+Class-composition-standardized recall showed relatively small subgroup
+gaps across the three models."
+
+Do not use the following claims:
+---------------------------------
+- "The models are fair across skin tones."
+- "There is no skin-tone bias."
+- "The models are unbiased."
+- "Skin tone does not affect performance."
+
+Recommended terminology:
+-------------------------
+- skin-tone sensitivity
+- subgroup performance variation
+- performance heterogeneity
+- clinical-image domain shift
+- exploratory subgroup analysis

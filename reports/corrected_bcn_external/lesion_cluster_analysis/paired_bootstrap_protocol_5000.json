@@ -1,0 +1,56 @@
+{
+  "analysis": "Paired class-stratified lesion-cluster bootstrap",
+  "dataset": "BCN20000 mapped seven-class external evaluation subset",
+  "source_partition": "bcn_20k_train; not official BCN20000 test split",
+  "n_images": 11933,
+  "n_unique_lesions": 3451,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "lesion_clusters_per_class": {
+    "akiec": 236,
+    "bcc": 983,
+    "bkl": 353,
+    "df": 40,
+    "mel": 523,
+    "nv": 1279,
+    "vasc": 37
+  },
+  "models": [
+    "ResNet-50",
+    "EfficientNet-B0",
+    "Swin-Tiny"
+  ],
+  "comparisons": [
+    "Swin-Tiny minus ResNet-50",
+    "Swin-Tiny minus EfficientNet-B0"
+  ],
+  "bootstrap_replicates": 5000,
+  "random_seed": 20261106,
+  "sampling": "Within each class, sample the observed number of lesion IDs with replacement. Retain every image belonging to each sampled lesion. The same sampled lesion IDs are used for every model in each replicate.",
+  "primary_endpoint": "Lesion-level Macro-F1 difference",
+  "multiple_comparison_correction": "Bonferroni correction for two two-sided primary comparisons; 97.5% percentile CI for each comparison.",
+  "secondary_metrics": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro_f1",
+    "macro_precision",
+    "macro_recall"
+  ],
+  "secondary_confidence_intervals": "Pointwise 95% paired percentile bootstrap intervals.",
+  "macro_auroc": "Point estimates only; no bootstrap CI calculated.",
+  "external_labels_used_for_training_or_tuning": false,
+  "limitations": [
+    "Class-stratified intervals condition on the observed number of lesion clusters per diagnosis class.",
+    "Patient-level clustering was not performed. The cluster unit is lesion_id.",
+    "This subset comes from bcn_20k_train and is not the official BCN20000 test partition.",
+    "Bonferroni-adjusted intervals apply only to the two pre-specified lesion-level Macro-F1 comparisons.",
+    "Secondary 95% intervals are pointwise and are not adjusted for multiple comparisons."
+  ]
+}

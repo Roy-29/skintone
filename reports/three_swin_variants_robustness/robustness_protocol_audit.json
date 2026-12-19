@@ -1,0 +1,168 @@
+{
+  "experiment": "Three Swin variants robustness analysis",
+  "dataset": "Labeled BCN external evaluation subset",
+  "image_root": "D:\\SkinLesionResearch\\data_external\\BCN20000\\bcn_20k_train",
+  "metadata": "D:\\SkinLesionResearch\\splits\\bcn_external_eval_7class.csv",
+  "number_of_images": 11933,
+  "number_of_unique_lesions": 3451,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "checkpoints": {
+    "Baseline_Swin": "D:\\SkinLesionResearch\\models\\swin_t_baseline_best.pth",
+    "ClassBalanced_Swin": "D:\\SkinLesionResearch\\models\\swin_t_classbalanced_best.pth",
+    "CorrectedCE_Recovery": "D:\\SkinLesionResearch\\models\\swin_t_ce_corrected_resume_best.pth"
+  },
+  "conditions": [
+    {
+      "condition": "clean",
+      "corruption": "clean",
+      "severity": null
+    },
+    {
+      "condition": "brightness_s1",
+      "corruption": "brightness",
+      "severity": 0.85
+    },
+    {
+      "condition": "brightness_s2",
+      "corruption": "brightness",
+      "severity": 0.7
+    },
+    {
+      "condition": "brightness_s3",
+      "corruption": "brightness",
+      "severity": 0.55
+    },
+    {
+      "condition": "contrast_s1",
+      "corruption": "contrast",
+      "severity": 0.85
+    },
+    {
+      "condition": "contrast_s2",
+      "corruption": "contrast",
+      "severity": 0.7
+    },
+    {
+      "condition": "contrast_s3",
+      "corruption": "contrast",
+      "severity": 0.55
+    },
+    {
+      "condition": "blur_s1",
+      "corruption": "blur",
+      "severity": 0.5
+    },
+    {
+      "condition": "blur_s2",
+      "corruption": "blur",
+      "severity": 1.0
+    },
+    {
+      "condition": "blur_s3",
+      "corruption": "blur",
+      "severity": 1.5
+    },
+    {
+      "condition": "jpeg_s1",
+      "corruption": "jpeg",
+      "severity": 75
+    },
+    {
+      "condition": "jpeg_s2",
+      "corruption": "jpeg",
+      "severity": 50
+    },
+    {
+      "condition": "jpeg_s3",
+      "corruption": "jpeg",
+      "severity": 30
+    },
+    {
+      "condition": "noise_s1",
+      "corruption": "noise",
+      "severity": 0.02
+    },
+    {
+      "condition": "noise_s2",
+      "corruption": "noise",
+      "severity": 0.05
+    },
+    {
+      "condition": "noise_s3",
+      "corruption": "noise",
+      "severity": 0.1
+    },
+    {
+      "condition": "resolution_s1",
+      "corruption": "resolution",
+      "severity": 112
+    },
+    {
+      "condition": "resolution_s2",
+      "corruption": "resolution",
+      "severity": 56
+    },
+    {
+      "condition": "resolution_s3",
+      "corruption": "resolution",
+      "severity": 28
+    }
+  ],
+  "preprocessing": {
+    "resize": [
+      256,
+      256
+    ],
+    "center_crop": [
+      224,
+      224
+    ],
+    "normalization": "ImageNet mean and standard deviation",
+    "corruption_order": "After resize and center crop, before tensor normalization"
+  },
+  "cache": {
+    "enabled": true,
+    "condition_cache_directory": "D:\\SkinLesionResearch\\reports\\three_swin_variants_robustness\\condition_cache",
+    "partial_checkpoint_every_batches": 50,
+    "protocol_version": "robustness_v2_resume",
+    "cache_signature": "7de594a06f15eef541860a89269eba52d2fb52f2c09ccb05af2c9681a97637a2"
+  },
+  "bootstrap": {
+    "unit": "lesion_id",
+    "stratification": "diagnostic class",
+    "replicates": 2000,
+    "random_seed": 20261106,
+    "paired_across_models": true,
+    "paired_across_conditions": true,
+    "confidence_interval": "percentile"
+  },
+  "primary_metrics": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro_f1"
+  ],
+  "lesion_aggregation": "Mean probabilities of all images belonging to the same lesion",
+  "clean_prediction_check": {
+    "performed": true,
+    "mae_tolerance": 0.02
+  },
+  "model_training_performed": false,
+  "fine_tuning_performed": false,
+  "external_label_based_model_selection": false,
+  "limitations": [
+    "Synthetic corruptions do not represent all clinical imaging variations.",
+    "Lesion-level aggregation uses mean image probabilities.",
+    "Bonferroni adjustment is within each condition and metric for the three model-pair comparisons.",
+    "No global multiplicity adjustment across all corruption conditions and metrics.",
+    "Patient-level clustering was unavailable; lesion_id was used.",
+    "The BCN subset is not the official BCN20000 test set."
+  ]
+}

@@ -1,0 +1,19 @@
+Model,Corruption,Mean Accuracy,Mean Balanced Accuracy,Mean Macro-F1,Mean AUROC,Mean Accuracy Drop,Mean Macro-F1 Drop
+ResNet-50,contrast,0.7994,0.609,0.6068,0.9455,0.0319,0.0523
+ResNet-50,noise,0.673,0.1699,0.1544,0.6603,0.1583,0.5047
+ResNet-50,jpeg,0.6959,0.2744,0.3096,0.8682,0.1354,0.3494
+ResNet-50,flip,0.8283,0.666,0.6957,0.9585,0.003,-0.0367
+ResNet-50,brightness,0.7502,0.4146,0.4484,0.8636,0.0812,0.2107
+ResNet-50,blur,0.6923,0.2679,0.2702,0.8425,0.1391,0.3889
+EfficientNet-B0,blur,0.6806,0.2955,0.2428,0.6814,0.1407,0.4268
+EfficientNet-B0,jpeg,0.6906,0.348,0.3412,0.808,0.1307,0.3284
+EfficientNet-B0,flip,0.8174,0.7048,0.6666,0.9608,0.004,0.003
+EfficientNet-B0,contrast,0.7455,0.5243,0.5033,0.8802,0.0758,0.1663
+EfficientNet-B0,brightness,0.7468,0.4494,0.4624,0.8569,0.0745,0.2072
+EfficientNet-B0,noise,0.668,0.1427,0.1145,0.4912,0.1534,0.5551
+Swin-Tiny,jpeg,0.7232,0.3536,0.385,0.8801,0.1401,0.3243
+Swin-Tiny,blur,0.7179,0.3657,0.3433,0.8858,0.1454,0.366
+Swin-Tiny,brightness,0.851,0.6334,0.676,0.9723,0.0123,0.0333
+Swin-Tiny,contrast,0.836,0.6726,0.6749,0.9688,0.0273,0.0344
+Swin-Tiny,flip,0.8573,0.6986,0.7138,0.9756,0.006,-0.0044
+Swin-Tiny,noise,0.7572,0.5181,0.4748,0.9125,0.1061,0.2345

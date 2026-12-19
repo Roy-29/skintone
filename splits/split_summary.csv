@@ -1,0 +1,4 @@
+split,images,percentage
+train,8009,79.99
+validation,1002,10.01
+test,1002,10.01

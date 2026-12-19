@@ -1,0 +1,41 @@
+{
+    "checkpoint_path": "D:\\SkinLesionResearch\\models\\swin_t_ce_corrected_best.pth",
+    "checkpoint_epoch": 16,
+    "best_validation_macro_f1": 0.7418967897493679,
+    "class_names": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ],
+    "architecture": "swin_tiny_patch4_window7_224",
+    "model_name": "Swin-Tiny-CorrectedCE",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "batch_size": 4,
+    "num_workers": 0,
+    "amp_enabled": false,
+    "image_size": 224,
+    "evaluation_transform": [
+        "Resize((256, 256))",
+        "CenterCrop(224)",
+        "ToTensor()",
+        "ImageNet Normalize"
+    ],
+    "class_order": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ],
+    "ham_test_csv": "D:\\SkinLesionResearch\\splits\\test.csv",
+    "bcn_eval_csv": "D:\\SkinLesionResearch\\splits\\bcn_external_eval_7class.csv",
+    "bcn_image_folder": "D:\\SkinLesionResearch\\data_external\\BCN20000\\bcn_20k_train",
+    "bcn_dataset_note": "Labeled external evaluation subset prepared from bcn_20k_train; not the official bcn_20k_test split."
+}

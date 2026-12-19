@@ -1,0 +1,4 @@
+Model,Images,XAI Subset Accuracy,Mean Dice,Median Dice,Mean IoU,Median IoU,Mean Confidence
+ResNet-50,126,0.627,0.4605,0.464,0.3127,0.3021,0.8055
+EfficientNet-B0,126,0.6508,0.5426,0.5367,0.3889,0.3668,0.7487
+Swin-Tiny,126,0.7063,0.4287,0.4803,0.3134,0.316,0.8826

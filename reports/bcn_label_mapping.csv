@@ -1,0 +1,9 @@
+bcn_label,mapped_label,action
+NV,nv,include
+MEL,mel,include
+BCC,bcc,include
+BKL,bkl,include
+AK,akiec,include - harmonized
+DF,df,include
+VASC,vasc,include
+SCC,,exclude - no HAM10000 7-class equivalent

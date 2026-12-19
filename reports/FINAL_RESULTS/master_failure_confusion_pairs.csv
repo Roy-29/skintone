@@ -1,0 +1,198 @@
+true_label,pred_label,errors,percentage_of_errors,model,dataset
+mel,nv,1408,21.555419473361912,EfficientNet-B0,BCN20000 External
+bcc,nv,1070,16.38089406001225,EfficientNet-B0,BCN20000 External
+mel,bkl,786,12.033067973055726,EfficientNet-B0,BCN20000 External
+bcc,bkl,467,7.149418248622168,EfficientNet-B0,BCN20000 External
+bkl,nv,457,6.996325780771586,EfficientNet-B0,BCN20000 External
+akiec,bkl,317,4.853031230863442,EfficientNet-B0,BCN20000 External
+nv,bkl,307,4.69993876301286,EfficientNet-B0,BCN20000 External
+bcc,akiec,299,4.577464788732394,EfficientNet-B0,BCN20000 External
+akiec,nv,228,3.490508266993264,EfficientNet-B0,BCN20000 External
+bcc,df,191,2.9240661359461115,EfficientNet-B0,BCN20000 External
+mel,akiec,100,1.5309246785058177,EfficientNet-B0,BCN20000 External
+mel,bcc,72,1.1022657685241886,EfficientNet-B0,BCN20000 External
+df,nv,71,1.0869565217391304,EfficientNet-B0,BCN20000 External
+vasc,nv,66,1.0104102878138397,EfficientNet-B0,BCN20000 External
+nv,df,61,0.9338640538885488,EfficientNet-B0,BCN20000 External
+nv,vasc,59,0.9032455603184324,EfficientNet-B0,BCN20000 External
+nv,bcc,55,0.8420085731781997,EfficientNet-B0,BCN20000 External
+akiec,df,53,0.8113900796080833,EfficientNet-B0,BCN20000 External
+bkl,bcc,52,0.7960808328230251,EfficientNet-B0,BCN20000 External
+mel,df,48,0.7348438456827924,EfficientNet-B0,BCN20000 External
+nv,mel,45,0.6889161053276179,EfficientNet-B0,BCN20000 External
+akiec,bcc,41,0.6276791181873852,EfficientNet-B0,BCN20000 External
+bcc,mel,41,0.6276791181873852,EfficientNet-B0,BCN20000 External
+bkl,akiec,39,0.5970606246172688,EfficientNet-B0,BCN20000 External
+bcc,vasc,31,0.4745866503368034,EfficientNet-B0,BCN20000 External
+bkl,mel,31,0.4745866503368034,EfficientNet-B0,BCN20000 External
+bkl,df,29,0.4439681567666871,EfficientNet-B0,BCN20000 External
+mel,vasc,26,0.3980404164115125,EfficientNet-B0,BCN20000 External
+nv,akiec,21,0.3214941824862217,EfficientNet-B0,BCN20000 External
+df,bkl,20,0.3061849357011635,EfficientNet-B0,BCN20000 External
+akiec,mel,10,0.1530924678505817,EfficientNet-B0,BCN20000 External
+df,bcc,9,0.1377832210655235,EfficientNet-B0,BCN20000 External
+vasc,bcc,9,0.1377832210655235,EfficientNet-B0,BCN20000 External
+bkl,vasc,4,0.0612369871402327,EfficientNet-B0,BCN20000 External
+vasc,bkl,3,0.0459277403551745,EfficientNet-B0,BCN20000 External
+df,akiec,3,0.0459277403551745,EfficientNet-B0,BCN20000 External
+akiec,vasc,2,0.0306184935701163,EfficientNet-B0,BCN20000 External
+vasc,akiec,1,0.0153092467850581,EfficientNet-B0,BCN20000 External
+mel,nv,57,31.84357541899441,EfficientNet-B0,HAM10000 Internal Test
+bkl,nv,18,10.05586592178771,EfficientNet-B0,HAM10000 Internal Test
+mel,bkl,16,8.938547486033519,EfficientNet-B0,HAM10000 Internal Test
+nv,mel,15,8.379888268156424,EfficientNet-B0,HAM10000 Internal Test
+akiec,bkl,12,6.70391061452514,EfficientNet-B0,HAM10000 Internal Test
+nv,bkl,10,5.58659217877095,EfficientNet-B0,HAM10000 Internal Test
+bcc,nv,7,3.910614525139665,EfficientNet-B0,HAM10000 Internal Test
+bkl,mel,5,2.793296089385475,EfficientNet-B0,HAM10000 Internal Test
+bkl,akiec,4,2.23463687150838,EfficientNet-B0,HAM10000 Internal Test
+nv,bcc,4,2.23463687150838,EfficientNet-B0,HAM10000 Internal Test
+bcc,vasc,4,2.23463687150838,EfficientNet-B0,HAM10000 Internal Test
+mel,df,3,1.675977653631285,EfficientNet-B0,HAM10000 Internal Test
+mel,vasc,3,1.675977653631285,EfficientNet-B0,HAM10000 Internal Test
+akiec,df,3,1.675977653631285,EfficientNet-B0,HAM10000 Internal Test
+nv,vasc,3,1.675977653631285,EfficientNet-B0,HAM10000 Internal Test
+bcc,bkl,2,1.11731843575419,EfficientNet-B0,HAM10000 Internal Test
+akiec,bcc,2,1.11731843575419,EfficientNet-B0,HAM10000 Internal Test
+vasc,bkl,2,1.11731843575419,EfficientNet-B0,HAM10000 Internal Test
+mel,akiec,2,1.11731843575419,EfficientNet-B0,HAM10000 Internal Test
+bcc,mel,2,1.11731843575419,EfficientNet-B0,HAM10000 Internal Test
+akiec,mel,1,0.5586592178770949,EfficientNet-B0,HAM10000 Internal Test
+bcc,df,1,0.5586592178770949,EfficientNet-B0,HAM10000 Internal Test
+akiec,nv,1,0.5586592178770949,EfficientNet-B0,HAM10000 Internal Test
+bkl,bcc,1,0.5586592178770949,EfficientNet-B0,HAM10000 Internal Test
+nv,df,1,0.5586592178770949,EfficientNet-B0,HAM10000 Internal Test
+mel,nv,1884,29.548306148055207,ResNet-50,BCN20000 External
+bcc,nv,1419,22.25533249686324,ResNet-50,BCN20000 External
+bkl,nv,707,11.088456712672524,ResNet-50,BCN20000 External
+akiec,nv,434,6.806775407779172,ResNet-50,BCN20000 External
+bcc,akiec,252,3.9523212045169385,ResNet-50,BCN20000 External
+mel,bkl,181,2.838770388958595,ResNet-50,BCN20000 External
+bcc,bkl,175,2.7446675031367627,ResNet-50,BCN20000 External
+nv,bkl,150,2.3525721455457966,ResNet-50,BCN20000 External
+bcc,mel,123,1.9291091593475531,ResNet-50,BCN20000 External
+akiec,bkl,120,1.8820577164366372,ResNet-50,BCN20000 External
+nv,mel,116,1.819322459222083,ResNet-50,BCN20000 External
+df,nv,75,1.1762860727728983,ResNet-50,BCN20000 External
+mel,akiec,73,1.144918444165621,ResNet-50,BCN20000 External
+nv,bcc,70,1.0978670012547052,ResNet-50,BCN20000 External
+bcc,df,67,1.0508155583437893,ResNet-50,BCN20000 External
+mel,bcc,58,0.9096612296110416,ResNet-50,BCN20000 External
+bkl,mel,56,0.8782936010037641,ResNet-50,BCN20000 External
+bkl,bcc,55,0.8626097867001254,ResNet-50,BCN20000 External
+vasc,nv,54,0.8469259723964868,ResNet-50,BCN20000 External
+akiec,bcc,42,0.6587202007528231,ResNet-50,BCN20000 External
+nv,df,37,0.5803011292346298,ResNet-50,BCN20000 External
+akiec,mel,31,0.486198243412798,ResNet-50,BCN20000 External
+akiec,df,30,0.4705144291091593,ResNet-50,BCN20000 External
+bkl,akiec,27,0.4234629861982434,ResNet-50,BCN20000 External
+mel,df,22,0.3450439146800502,ResNet-50,BCN20000 External
+nv,akiec,20,0.3136762860727729,ResNet-50,BCN20000 External
+bcc,vasc,19,0.2979924717691342,ResNet-50,BCN20000 External
+df,bkl,16,0.2509410288582183,ResNet-50,BCN20000 External
+nv,vasc,13,0.2038895859473024,ResNet-50,BCN20000 External
+bkl,df,10,0.1568381430363864,ResNet-50,BCN20000 External
+vasc,bcc,8,0.1254705144291091,ResNet-50,BCN20000 External
+mel,vasc,8,0.1254705144291091,ResNet-50,BCN20000 External
+df,bcc,6,0.0941028858218318,ResNet-50,BCN20000 External
+bkl,vasc,5,0.0784190715181932,ResNet-50,BCN20000 External
+vasc,df,5,0.0784190715181932,ResNet-50,BCN20000 External
+vasc,mel,4,0.0627352572145545,ResNet-50,BCN20000 External
+df,akiec,2,0.0313676286072772,ResNet-50,BCN20000 External
+vasc,bkl,2,0.0313676286072772,ResNet-50,BCN20000 External
+mel,nv,54,31.952662721893493,ResNet-50,HAM10000 Internal Test
+bkl,nv,16,9.467455621301776,ResNet-50,HAM10000 Internal Test
+nv,mel,15,8.875739644970414,ResNet-50,HAM10000 Internal Test
+akiec,bkl,10,5.9171597633136095,ResNet-50,HAM10000 Internal Test
+mel,bkl,10,5.9171597633136095,ResNet-50,HAM10000 Internal Test
+nv,bkl,8,4.733727810650888,ResNet-50,HAM10000 Internal Test
+bkl,mel,6,3.5502958579881656,ResNet-50,HAM10000 Internal Test
+akiec,nv,6,3.5502958579881656,ResNet-50,HAM10000 Internal Test
+bcc,nv,5,2.9585798816568047,ResNet-50,HAM10000 Internal Test
+akiec,mel,5,2.9585798816568047,ResNet-50,HAM10000 Internal Test
+nv,bcc,4,2.366863905325444,ResNet-50,HAM10000 Internal Test
+akiec,bcc,4,2.366863905325444,ResNet-50,HAM10000 Internal Test
+bcc,bkl,3,1.7751479289940828,ResNet-50,HAM10000 Internal Test
+bcc,vasc,3,1.7751479289940828,ResNet-50,HAM10000 Internal Test
+mel,akiec,2,1.183431952662722,ResNet-50,HAM10000 Internal Test
+bcc,mel,2,1.183431952662722,ResNet-50,HAM10000 Internal Test
+vasc,nv,2,1.183431952662722,ResNet-50,HAM10000 Internal Test
+vasc,bkl,2,1.183431952662722,ResNet-50,HAM10000 Internal Test
+mel,bcc,2,1.183431952662722,ResNet-50,HAM10000 Internal Test
+df,nv,2,1.183431952662722,ResNet-50,HAM10000 Internal Test
+bkl,akiec,1,0.591715976331361,ResNet-50,HAM10000 Internal Test
+bcc,df,1,0.591715976331361,ResNet-50,HAM10000 Internal Test
+akiec,df,1,0.591715976331361,ResNet-50,HAM10000 Internal Test
+df,mel,1,0.591715976331361,ResNet-50,HAM10000 Internal Test
+mel,vasc,1,0.591715976331361,ResNet-50,HAM10000 Internal Test
+nv,df,1,0.591715976331361,ResNet-50,HAM10000 Internal Test
+nv,vasc,1,0.591715976331361,ResNet-50,HAM10000 Internal Test
+vasc,mel,1,0.591715976331361,ResNet-50,HAM10000 Internal Test
+mel,nv,1007,20.805785123966945,Swin-Tiny,BCN20000 External
+bcc,nv,440,9.090909090909092,Swin-Tiny,BCN20000 External
+mel,bkl,359,7.417355371900826,Swin-Tiny,BCN20000 External
+bkl,nv,358,7.396694214876033,Swin-Tiny,BCN20000 External
+bcc,akiec,308,6.363636363636363,Swin-Tiny,BCN20000 External
+akiec,bkl,231,4.7727272727272725,Swin-Tiny,BCN20000 External
+bcc,bkl,230,4.75206611570248,Swin-Tiny,BCN20000 External
+nv,mel,229,4.731404958677686,Swin-Tiny,BCN20000 External
+akiec,nv,204,4.214876033057851,Swin-Tiny,BCN20000 External
+bcc,mel,198,4.090909090909091,Swin-Tiny,BCN20000 External
+mel,bcc,172,3.553719008264463,Swin-Tiny,BCN20000 External
+nv,bkl,163,3.3677685950413223,Swin-Tiny,BCN20000 External
+nv,bcc,142,2.9338842975206614,Swin-Tiny,BCN20000 External
+bkl,bcc,130,2.6859504132231407,Swin-Tiny,BCN20000 External
+akiec,bcc,120,2.479338842975207,Swin-Tiny,BCN20000 External
+bkl,mel,111,2.293388429752066,Swin-Tiny,BCN20000 External
+mel,akiec,77,1.5909090909090908,Swin-Tiny,BCN20000 External
+akiec,mel,65,1.3429752066115703,Swin-Tiny,BCN20000 External
+df,nv,60,1.2396694214876034,Swin-Tiny,BCN20000 External
+bkl,akiec,41,0.8471074380165289,Swin-Tiny,BCN20000 External
+vasc,nv,40,0.8264462809917356,Swin-Tiny,BCN20000 External
+bcc,df,26,0.5371900826446281,Swin-Tiny,BCN20000 External
+df,bcc,23,0.4752066115702479,Swin-Tiny,BCN20000 External
+bcc,vasc,15,0.3099173553719008,Swin-Tiny,BCN20000 External
+nv,df,13,0.268595041322314,Swin-Tiny,BCN20000 External
+vasc,bcc,13,0.268595041322314,Swin-Tiny,BCN20000 External
+nv,akiec,11,0.2272727272727272,Swin-Tiny,BCN20000 External
+akiec,df,9,0.1859504132231405,Swin-Tiny,BCN20000 External
+df,mel,6,0.1239669421487603,Swin-Tiny,BCN20000 External
+nv,vasc,6,0.1239669421487603,Swin-Tiny,BCN20000 External
+df,bkl,6,0.1239669421487603,Swin-Tiny,BCN20000 External
+mel,df,6,0.1239669421487603,Swin-Tiny,BCN20000 External
+vasc,mel,5,0.1033057851239669,Swin-Tiny,BCN20000 External
+bkl,vasc,5,0.1033057851239669,Swin-Tiny,BCN20000 External
+vasc,bkl,4,0.0826446280991735,Swin-Tiny,BCN20000 External
+df,akiec,3,0.0619834710743801,Swin-Tiny,BCN20000 External
+vasc,df,2,0.0413223140495867,Swin-Tiny,BCN20000 External
+bkl,df,1,0.0206611570247933,Swin-Tiny,BCN20000 External
+mel,vasc,1,0.0206611570247933,Swin-Tiny,BCN20000 External
+mel,nv,29,21.16788321167883,Swin-Tiny,HAM10000 Internal Test
+nv,mel,21,15.328467153284672,Swin-Tiny,HAM10000 Internal Test
+bkl,nv,12,8.75912408759124,Swin-Tiny,HAM10000 Internal Test
+nv,bkl,10,7.299270072992701,Swin-Tiny,HAM10000 Internal Test
+akiec,bkl,9,6.569343065693431,Swin-Tiny,HAM10000 Internal Test
+nv,bcc,6,4.37956204379562,Swin-Tiny,HAM10000 Internal Test
+bkl,mel,5,3.6496350364963503,Swin-Tiny,HAM10000 Internal Test
+mel,bcc,5,3.6496350364963503,Swin-Tiny,HAM10000 Internal Test
+mel,bkl,5,3.6496350364963503,Swin-Tiny,HAM10000 Internal Test
+akiec,mel,4,2.9197080291970803,Swin-Tiny,HAM10000 Internal Test
+bkl,bcc,4,2.9197080291970803,Swin-Tiny,HAM10000 Internal Test
+akiec,bcc,3,2.18978102189781,Swin-Tiny,HAM10000 Internal Test
+bcc,bkl,3,2.18978102189781,Swin-Tiny,HAM10000 Internal Test
+df,mel,3,2.18978102189781,Swin-Tiny,HAM10000 Internal Test
+bkl,akiec,2,1.45985401459854,Swin-Tiny,HAM10000 Internal Test
+vasc,bkl,2,1.45985401459854,Swin-Tiny,HAM10000 Internal Test
+df,bcc,2,1.45985401459854,Swin-Tiny,HAM10000 Internal Test
+akiec,df,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+bcc,df,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+bcc,vasc,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+akiec,nv,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+bcc,mel,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+nv,akiec,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+df,nv,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+mel,vasc,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+nv,df,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+vasc,bcc,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+vasc,df,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test
+vasc,mel,1,0.7299270072992701,Swin-Tiny,HAM10000 Internal Test

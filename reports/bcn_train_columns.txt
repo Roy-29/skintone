@@ -1,0 +1,8 @@
+bcn_filename
+age_approx
+anatom_site_general
+diagnosis
+lesion_id
+capture_date
+sex
+split

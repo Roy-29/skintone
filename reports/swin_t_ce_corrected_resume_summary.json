@@ -1,0 +1,15 @@
+{
+    "best_epoch": 23,
+    "checkpoint_epoch": 23,
+    "best_validation_macro_f1": 0.753894316064696,
+    "recomputed_validation_loss": 0.49286882562855927,
+    "accuracy": 0.8493013972055888,
+    "balanced_accuracy": 0.7446075467397428,
+    "macro_f1": 0.753894316064696,
+    "macro_precision": 0.7821069683580786,
+    "macro_recall": 0.7446075467397428,
+    "macro_auroc": 0.9756991758274541,
+    "checkpoint": "D:\\SkinLesionResearch\\models\\swin_t_ce_corrected_resume_best.pth",
+    "source_checkpoint": "D:\\SkinLesionResearch\\models\\swin_t_ce_corrected_best.pth",
+    "note": "Recovery continuation from epoch 16. Original scheduler and RNG states were unavailable; this is not an exact bitwise resume. Selection used HAM validation only."
+}

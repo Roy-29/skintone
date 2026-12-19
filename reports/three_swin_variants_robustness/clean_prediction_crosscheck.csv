@@ -1,0 +1,4 @@
+model,mean_absolute_probability_difference,maximum_absolute_probability_difference,tolerance,passed
+Baseline_Swin,3.904381173924776e-08,7.569789886474609e-06,0.02,True
+ClassBalanced_Swin,3.402316650635839e-08,3.039836883544922e-06,0.02,True
+CorrectedCE_Recovery,3.497105538485812e-08,3.069639205932617e-06,0.02,True

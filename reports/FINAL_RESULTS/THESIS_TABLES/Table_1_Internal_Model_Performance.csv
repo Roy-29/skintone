@@ -1,0 +1,4 @@
+Model,Accuracy,Balanced Accuracy,Macro-F1,Macro Precision,Macro Recall
+ResNet-50,0.8313,0.6375,0.6591,0.7253,0.6375
+EfficientNet-B0,0.8214,0.7071,0.6696,0.6848,0.7071
+Swin-Tiny,0.8633,0.6904,0.7093,0.7521,0.6904

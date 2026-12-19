@@ -1,0 +1,2 @@
+model,dataset,n_images,accuracy,balanced_accuracy,macro_f1,macro_precision,macro_recall,macro_auroc
+Swin-Tiny-ClassBalanced,BCN20000 External Subset,11933,0.5783122433587531,0.4581620907962953,0.44175604640007327,0.4910272883716396,0.4581620907962953,0.8652709523892185

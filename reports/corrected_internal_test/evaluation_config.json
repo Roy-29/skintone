@@ -1,0 +1,22 @@
+{
+    "test_csv": "D:\\SkinLesionResearch\\splits\\test.csv",
+    "image_size": 224,
+    "resize": [
+        256,
+        256
+    ],
+    "center_crop": 224,
+    "batch_size": 4,
+    "device": "cuda",
+    "amp": false,
+    "classes": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ],
+    "note": "Corrected internal test evaluation. No training or external data used."
+}

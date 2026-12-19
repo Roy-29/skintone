@@ -1,0 +1,37 @@
+4.X Skin-Tone Sensitivity Analysis on DDI
+
+The Dermatology Diagnostics Initiative (DDI) dataset was incorporated as
+a secondary clinical-image dataset to investigate model performance
+variation across Fitzpatrick skin-tone groups. The DDI audit contained
+656 image records with complete image matching. A strict disease-level
+mapping to the seven HAM10000 categories retained 328 images. Because
+the retained subset was highly imbalanced, with particularly sparse
+support for akiec and vasc, a secondary common-class analysis was
+performed on bkl, df, mel, nv, and vasc.
+
+For the common-five analysis, the number of images per model was 275,
+with 95 images from Fitzpatrick I-II, 112 from Fitzpatrick III-IV, and
+68 from Fitzpatrick V-VI.
+
+ResNet-50 produced Macro-F1 values of 0.1353, 0.1506, and 0.1106 for
+Fitzpatrick I-II, III-IV, and V-VI, respectively. EfficientNet-B0
+produced corresponding Macro-F1 values of 0.1537, 0.1486, and 0.1387,
+while Swin-Tiny produced 0.1638, 0.1863, and 0.1387.
+
+The corresponding maximum subgroup Macro-F1 gaps were 0.0399 for
+ResNet-50, 0.0151 for EfficientNet-B0, and 0.0476 for Swin-Tiny.
+
+Bootstrap confidence intervals and pairwise subgroup comparisons were
+also calculated. The observed differences were not consistent across
+models, and several confidence intervals included zero. In addition,
+the disease-class composition differed between skin-tone groups,
+limiting direct interpretation of raw subgroup metrics.
+
+To reduce the influence of these composition differences, a
+class-composition-standardized recall analysis was conducted. The
+resulting maximum standardized-recall gaps were 0.0520 for ResNet-50,
+0.0246 for EfficientNet-B0, and 0.0186 for Swin-Tiny.
+
+These findings indicate measurable subgroup performance variation in the
+DDI clinical-image setting, but they do not provide causal evidence
+that skin tone itself accounts for the observed differences.

@@ -1,0 +1,8 @@
+﻿,pred_akiec,pred_bcc,pred_bkl,pred_df,pred_mel,pred_nv,pred_vasc
+true_akiec,19,2,8,2,1,1,0
+true_bcc,0,47,2,0,0,3,0
+true_bkl,8,1,85,0,4,12,0
+true_df,0,0,0,8,0,3,0
+true_mel,0,4,8,0,55,43,1
+true_nv,3,5,6,2,9,645,0
+true_vasc,0,1,1,1,1,0,11

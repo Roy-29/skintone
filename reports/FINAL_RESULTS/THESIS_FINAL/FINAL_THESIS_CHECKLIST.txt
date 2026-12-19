@@ -1,0 +1,30 @@
+FINAL THESIS CHECKLIST
+======================
+
+[OK] HAM10000 leakage-controlled split
+[OK] ResNet-50 evaluation
+[OK] EfficientNet-B0 evaluation
+[OK] Swin-Tiny evaluation
+[OK] BCN20000 external evaluation
+[OK] Cross-dataset generalization analysis
+[OK] Paired bootstrap comparison
+[OK] McNemar comparison
+[OK] Grad-CAM++ analysis
+[OK] Swin attention rollout analysis
+[OK] Calibration analysis
+[OK] Robustness analysis
+[OK] Failure analysis
+[OK] High-confidence error analysis
+[OK] DDI dataset audit
+[OK] DDI strict disease mapping
+[OK] DDI skin-tone subgroup analysis
+[OK] DDI bootstrap confidence intervals
+[OK] DDI pairwise subgroup analysis
+[OK] DDI class-composition standardization
+
+Remaining work:
+1. Integrate the generated thesis text into the final document.
+2. Add Tables 10-15 to the Results/Appendix section as appropriate.
+3. Add DDI figures.
+4. Update Chapter 4, Chapter 5, Abstract, title and keywords.
+5. Perform final formatting and reference checking.

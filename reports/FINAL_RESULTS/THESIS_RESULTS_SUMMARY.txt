@@ -1,0 +1,41 @@
+SKIN LESION RESEARCH - FINAL RESULTS SUMMARY
+======================================================================
+
+INTERNAL TEST PERFORMANCE
+----------------------------------------------------------------------
+ResNet-50: Accuracy=0.8313, Balanced Accuracy=0.6375, Macro-F1=0.6591
+EfficientNet-B0: Accuracy=0.8214, Balanced Accuracy=0.7071, Macro-F1=0.6696
+Swin-Tiny: Accuracy=0.8633, Balanced Accuracy=0.6904, Macro-F1=0.7093
+
+CROSS-DATASET GENERALIZATION
+----------------------------------------------------------------------
+ResNet-50: Internal F1=0.6591, External F1=0.3222, Gap=0.3369
+EfficientNet-B0: Internal F1=0.6696, External F1=0.2864, Gap=0.3832
+Swin-Tiny: Internal F1=0.7093, External F1=0.4535, Gap=0.2558
+
+XAI
+----------------------------------------------------------------------
+EfficientNet-B0: Accuracy=0.6508, Mean Dice=0.5426, Mean IoU=0.3889
+ResNet-50: Accuracy=0.6270, Mean Dice=0.4605, Mean IoU=0.3127
+Swin-Tiny: Accuracy=0.7063, Mean Dice=0.4287, Mean IoU=0.3134
+
+CALIBRATION - EXTERNAL
+----------------------------------------------------------------------
+ResNet-50: ECE=0.3950, Brier=0.9165, NLL=6.4739
+EfficientNet-B0: ECE=0.2535, Brier=0.7809, NLL=1.9352
+Swin-Tiny: ECE=0.2488, Brier=0.6331, NLL=1.6297
+
+ROBUSTNESS
+----------------------------------------------------------------------
+ResNet-50: Worst Macro-F1=0.1145 under noise (severity 2)
+EfficientNet-B0: Worst Macro-F1=0.1142 under blur (severity 3)
+Swin-Tiny: Worst Macro-F1=0.1871 under blur (severity 3)
+
+FAILURE ANALYSIS - EXTERNAL
+----------------------------------------------------------------------
+EfficientNet-B0: Error rate=0.5474, Mean confidence=0.7061
+ResNet-50: Error rate=0.5343, Mean confidence=0.8606
+Swin-Tiny: Error rate=0.4056, Mean confidence=0.8426
+
+Note:
+XAI Dice/IoU quantify spatial alignment between explanation maps and available lesion masks; they do not establish clinical correctness of explanations.

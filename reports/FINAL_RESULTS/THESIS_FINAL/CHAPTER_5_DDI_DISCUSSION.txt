@@ -1,0 +1,33 @@
+5.X Discussion of Skin-Tone Sensitivity
+
+The DDI analysis extends the cross-dataset evaluation by examining
+performance across Fitzpatrick skin-tone groups in a clinical-image
+domain. Unlike the HAM10000/BCN20000 comparison, the DDI images are
+not directly equivalent to the primary dermoscopic evaluation protocol;
+therefore, the DDI results were interpreted as a secondary subgroup
+analysis under domain shift.
+
+All three models exhibited relatively low absolute performance on the
+DDI mapped subset. Within the common-five analysis, Macro-F1 varied
+across skin-tone groups, but the pattern differed between architectures.
+This lack of a uniform direction suggests that subgroup performance
+variation cannot be attributed to a single model-independent trend from
+the current evidence.
+
+A major consideration is class composition. Fitzpatrick groups differed
+in the relative number of bkl, df, mel, nv, and vasc cases. The nv class
+was the largest component, and the models showed substantially higher
+recall for nv than for several other classes. Therefore, raw subgroup
+accuracy and Macro-F1 are influenced by both skin-tone composition and
+disease-class composition.
+
+The standardized-recall analysis reduced this confounding influence.
+Maximum subgroup gaps ranged from 0.0186 for Swin-Tiny to 0.0520 for
+ResNet-50. These values suggest that the subgroup differences were
+smaller after accounting for the pooled common-five class distribution.
+
+The DDI findings therefore support reporting skin-tone sensitivity as an
+observed evaluation dimension rather than making a categorical fairness
+claim. Future work should use larger and more balanced skin-tone and
+disease-stratified datasets, preferably with matched clinical conditions
+and predefined subgroup evaluation protocols.

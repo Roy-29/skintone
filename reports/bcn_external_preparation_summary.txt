@@ -1,0 +1,30 @@
+BCN20000 EXTERNAL EVALUATION PREPARATION
+============================================================
+
+Original BCN train rows: 12413
+SCC excluded: 431
+BCN duplicate groups: 47
+Conflicting duplicate groups removed: 2
+Exact BCN/HAM overlap removed: 0
+Final external images: 11933
+Repeated lesion IDs: 8482
+
+Final class distribution:
+mapped_label
+akiec     729
+bcc      2802
+bkl      1124
+df        124
+mel      2847
+nv       4196
+vasc      111
+
+Label mapping:
+NV -> nv : include
+MEL -> mel : include
+BCC -> bcc : include
+BKL -> bkl : include
+AK -> akiec : include - harmonized
+DF -> df : include
+VASC -> vasc : include
+SCC ->  : exclude - no HAM10000 7-class equivalent

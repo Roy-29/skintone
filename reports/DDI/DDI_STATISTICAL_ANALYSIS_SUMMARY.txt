@@ -1,0 +1,15 @@
+DDI COMMON-5 STATISTICAL ANALYSIS
+============================================================
+Total common-class rows: 825
+Models: EfficientNet-B0, ResNet-50, Swin-Tiny
+Classes: bkl, df, mel, nv, vasc
+Bootstrap iterations: 3000
+Random seed: 20260929
+
+Skin-tone groups:
+  Fitzpatrick I-II: 285
+  Fitzpatrick III-IV: 336
+  Fitzpatrick V-VI: 204
+
+Important interpretation note:
+Subgroup differences are exploratory and should not be interpreted as causal evidence of skin-tone bias because class composition, sample size, and dataset/domain differences remain relevant.

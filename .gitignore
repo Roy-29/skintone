@@ -1,0 +1,38 @@
+# Python & virtual environments
+.venv/
+.venv-1/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Datasets
+data_external/
+data_skin_tone/
+
+# Model weights and checkpoints
+models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# Heavy report binaries & generated heatmaps
+*.rar
+*.zip
+*.npz
+*.npy
+reports/three_swin_variants_explainability/gradcam/
+reports/three_swin_variants_explainability/layercam/
+reports/three_swin_variants_explainability/raw_heatmaps/
+
+# Large redundant/local docs
+CLAUDE_THESIS_SOURCE_PACK.docx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

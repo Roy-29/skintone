@@ -1,0 +1,36 @@
+{
+  "experiment": "Deletion-insertion explanation faithfulness analysis",
+  "processing_mode": "Cache-only finalization; no GPU inference repeated",
+  "number_of_selected_cases": 42,
+  "number_of_curve_points": 27720,
+  "models": [
+    "Baseline_Swin",
+    "ClassBalanced_Swin",
+    "CorrectedCE_Recovery"
+  ],
+  "feature_layers": [
+    "stage3_14x14",
+    "stage4_7x7"
+  ],
+  "methods": [
+    "GradCAM",
+    "LayerCAM",
+    "Random"
+  ],
+  "random_control_repeats": 3,
+  "perturbation_steps": 10,
+  "integration": "Manual NumPy-compatible trapezoidal integration",
+  "merge_validation": "many_to_one: two CAM rows join to one averaged random row",
+  "primary_target": "predicted class",
+  "limitations": [
+    "Results depend on the Gaussian-blurred baseline.",
+    "Perturbations operate on feature-grid patches.",
+    "Feature grids have different spatial granularity.",
+    "Masking can introduce distribution shifts and boundary artefacts.",
+    "The 42 cases are illustrative selected examples.",
+    "Results are descriptive, not population-level confirmatory inference.",
+    "Deletion/insertion AUC is not clinical localization accuracy.",
+    "No lesion segmentation masks were used.",
+    "The BCN subset is not the official BCN20000 test set."
+  ]
+}

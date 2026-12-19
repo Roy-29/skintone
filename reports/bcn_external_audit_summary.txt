@@ -1,0 +1,17 @@
+BCN20000 EXTERNAL DATASET AUDIT
+============================================================
+
+Train metadata rows: 12413
+Test metadata rows: 6533
+Train images: 12413
+Test images: 6501
+Train/Test image ID overlap: 0
+Train exact duplicate groups: 47
+Test exact duplicate groups: 0
+Cross-split exact hash overlap: 0
+Unreadable train images: 0
+Unreadable test images: 0
+Non-RGB train images: 0
+Non-RGB test images: 0
+Small train images: 0
+Small test images: 0

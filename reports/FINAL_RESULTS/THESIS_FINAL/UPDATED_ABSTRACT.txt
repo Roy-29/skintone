@@ -1,0 +1,36 @@
+ABSTRACT
+
+Skin lesion classification systems can achieve strong performance on
+their development distribution while showing reduced generalization
+under dataset shift. This study investigates multi-class skin lesion
+classification using three architectures representing convolutional
+and transformer-based approaches: ResNet-50, EfficientNet-B0, and
+Swin-Tiny. The models were trained and evaluated on a cleaned and
+leakage-controlled HAM10000/ISIC-derived dataset and externally
+evaluated on BCN20000. Model behavior was further examined through
+explainability, probability calibration, corruption robustness, and
+failure analysis.
+
+The internal evaluation showed that Swin-Tiny achieved the highest
+overall accuracy and Macro-F1 among the three models, while the
+cross-dataset evaluation on BCN20000 demonstrated a substantial
+performance decline for all architectures. The analysis also revealed
+class-dependent generalization gaps, calibration degradation, and
+high-confidence external errors. Grad-CAM++ and attention rollout were
+used to quantify the spatial alignment of model explanations with lesion
+masks.
+
+A secondary analysis using the Dermatology Diagnostics Initiative (DDI)
+examined subgroup performance across Fitzpatrick skin-tone groups in a
+clinical-image domain. Strict disease-level mapping retained 328 images,
+while a common-five-class analysis was used for more stable subgroup
+comparison. Performance varied across skin-tone groups, but differences
+were not consistent across models. Class-composition-standardized recall
+showed comparatively small subgroup gaps, indicating that disease
+composition and dataset shift are important considerations when
+interpreting skin-tone subgroup results.
+
+Overall, the study demonstrates the importance of evaluating skin lesion
+models beyond in-distribution accuracy, including external
+generalization, explainability, calibration, robustness, failure modes,
+and subgroup sensitivity.

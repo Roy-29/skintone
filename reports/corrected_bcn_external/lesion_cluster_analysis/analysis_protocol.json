@@ -1,0 +1,10 @@
+{
+  "dataset": "BCN20000 mapped seven-class external evaluation subset",
+  "source_partition": "bcn_20k_train; not official BCN test",
+  "bootstrap_replicates": 1000,
+  "seed": 20261104,
+  "confidence_interval": "95% percentile",
+  "sampling": "Class-stratified lesion-cluster bootstrap; all images belonging to each sampled lesion are retained.",
+  "lesion_aggregation": "Arithmetic mean of image-level class probabilities per lesion.",
+  "external_labels_used_for_training_or_tuning": false
+}

@@ -1,0 +1,13 @@
+HAM10000 Split Methodology
+===========================
+
+Dataset: HAM10000
+Random state: 42
+Grouping variable: lesion_id
+Stratification target: dx
+Test split: StratifiedGroupKFold, n_splits=10
+Validation split: StratifiedGroupKFold, n_splits=9 on development set
+Target proportions: approximately 80% train / 10% validation / 10% test
+Exact duplicate exclusion rule: within each SHA-256 duplicate group, retain lexicographically smallest image_id
+
+Raw dataset was not modified.

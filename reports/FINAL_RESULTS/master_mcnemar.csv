@@ -1,0 +1,4 @@
+model_a,model_b,a_correct_b_wrong,a_wrong_b_correct,p_value
+Swin-Tiny,ResNet-50,81,49,0.0063286845107543
+Swin-Tiny,EfficientNet-B0,97,55,0.0008246821059034
+ResNet-50,EfficientNet-B0,62,52,0.3993731868805377

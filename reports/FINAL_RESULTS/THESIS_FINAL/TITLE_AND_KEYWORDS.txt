@@ -1,0 +1,27 @@
+FINAL THESIS TITLE
+==================
+
+Explainable Multi-Class Skin Lesion Classification with CNNs and
+Vision Transformers: Cross-Dataset Generalization, Calibration,
+Robustness, and Skin-Tone Sensitivity Analysis
+
+
+KEYWORDS
+========
+
+Skin lesion classification;
+HAM10000;
+BCN20000;
+DDI;
+Convolutional Neural Networks;
+Vision Transformers;
+Swin Transformer;
+Explainable AI;
+Grad-CAM++;
+Attention Rollout;
+Cross-dataset generalization;
+Calibration;
+Robustness;
+Skin-tone sensitivity;
+Fitzpatrick skin tone;
+Clinical image domain shift

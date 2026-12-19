@@ -1,0 +1,2 @@
+model,dataset,n_images,accuracy,balanced_accuracy,macro_f1,macro_precision,macro_recall,macro_auroc
+Swin-Tiny-ClassBalanced,HAM10000 Internal Test,1002,0.8642714570858283,0.7782160491115714,0.7894679885595028,0.8244213868887412,0.7782160491115714,0.9796185697306232

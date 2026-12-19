@@ -1,0 +1,36 @@
+{
+    "metadata": "D:\\SkinLesionResearch\\splits\\bcn_external_eval_7class.csv",
+    "prediction_files": {
+        "Baseline_Swin": "D:\\SkinLesionResearch\\reports\\corrected_bcn_external\\swintiny_bcn_predictions.csv",
+        "ClassBalanced_Swin": "D:\\SkinLesionResearch\\reports\\classbalanced_swin_evaluation\\external_bcn\\predictions.csv",
+        "CorrectedCE_Recovery": "D:\\SkinLesionResearch\\reports\\corrected_ce_swin_recovery_evaluation\\external_bcn_subset\\predictions.csv"
+    },
+    "image_count": 11933,
+    "unique_lesions": 3451,
+    "class_order": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ],
+    "lesion_counts_by_class": {
+        "akiec": 236,
+        "bcc": 983,
+        "bkl": 353,
+        "df": 40,
+        "mel": 523,
+        "nv": 1279,
+        "vasc": 37
+    },
+    "bootstrap_method": "Class-stratified paired lesion-cluster bootstrap",
+    "bootstrap_replicates": 5000,
+    "auroc_bootstrap_replicates": 1000,
+    "random_seed": 20261106,
+    "lesion_aggregation": "Arithmetic mean of image-level class probabilities within lesion_id, followed by argmax.",
+    "primary_endpoint": "Lesion-level Macro-F1; Bonferroni-adjusted confidence intervals for three model comparisons.",
+    "external_subset_note": "Labeled external evaluation subset derived from bcn_20k_train; not the official bcn_20k_test split.",
+    "external_labels_used_for_training": false
+}

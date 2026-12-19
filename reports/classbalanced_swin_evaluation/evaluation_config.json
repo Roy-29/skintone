@@ -1,0 +1,24 @@
+{
+  "experiment": "Swin-Tiny Class-Balanced Evaluation",
+  "checkpoint": "D:\\SkinLesionResearch\\models\\swin_t_classbalanced_best.pth",
+  "checkpoint_epoch": 13,
+  "checkpoint_best_validation_macro_f1": 0.76204383786161,
+  "preprocessing": "Resize(256,256) -> CenterCrop(224) -> ToTensor -> ImageNet normalization",
+  "batch_size": 4,
+  "amp": false,
+  "device": "cuda",
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "ham_test_csv": "D:\\SkinLesionResearch\\splits\\test.csv",
+  "bcn_external_csv": "D:\\SkinLesionResearch\\splits\\bcn_external_eval_7class.csv",
+  "external_partition": "bcn_20k_train mapped subset; not official BCN test",
+  "training_or_tuning_performed": false,
+  "checkpoint_modified": false
+}
